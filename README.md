@@ -19,7 +19,7 @@ Brugada syndrome is characterized by a coved-type ST-segment elevation in the ri
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/brugada-ecg.git
+git clone https://github.com/VVeebu/Brugada-ECG_IDSC
 cd brugada-ecg
 ```
 
